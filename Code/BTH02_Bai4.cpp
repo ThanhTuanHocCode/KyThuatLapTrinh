@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+double luyThua(int x, int n)
+{
+	if (n == 1)
+	{
+		return x;
+	}
+	if (n == 0)
+	{
+		return 1;
+	}
+	if (n<= 0)
+	{
+		return 1.0/x*luyThua(x, n + 1);
+	}
+	return x*luyThua( x, n - 1);
+}
+int main()
+{
+	int x, n;
+	cout << "Nhap x,n: ";
+	cin >> x >> n;
+	cout << x << "^" << n << "=" << luyThua(x, n) << endl;
+	return 0;
+}
